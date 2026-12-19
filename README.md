@@ -21,6 +21,5 @@ To recap, we are building a new game called Vax-Man. The rules are similar to Pa
   <li>Qt Library</li>
 </ul>
 
-Forked from: https://github.com/dzui42unit/pacman<br>
-Edited by: <a href="https://github.com/SimoMessek">Simo Messek</a>
+Edited by: <a href="https://github.com/MedMessek">M.M</a>
 
